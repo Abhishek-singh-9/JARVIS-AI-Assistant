@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JARVIS HUD — Stark Industries</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/hud.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <div class="hud-shell">
+    <div class="hud-topline">
+      <div class="hud-brand">STARK INDUSTRIES</div>
+      <div class="hud-subtitle">J.A.R.V.I.S. Advanced Operational Interface</div>
+    </div>
+
+    <div class="hud-grid">
+      <section class="panel panel-left">
+        <div class="panel-header">
+          <span>System Monitor</span>
+          <div class="status-pill status-online">ONLINE</div>
+        </div>
+        <div class="monitor-grid">
+          <div class="monitor-card">
+            <span class="label">CPU</span>
+            <span id="metric-cpu" class="metric">13%</span>
+          </div>
+          <div class="monitor-card">
+            <span class="label">MEMORY</span>
+            <span id="metric-memory" class="metric">42%</span>
+          </div>
+          <div class="monitor-card">
+            <span class="label">NETWORK</span>
+            <span id="metric-network" class="metric">88 Mbps</span>
+          </div>
+          <div class="monitor-card">
+            <span class="label">AI LOAD</span>
+            <span id="metric-ai" class="metric">7%</span>
+          </div>
+        </div>
+
+        <div class="system-panel">
+          <h3>Subsystems</h3>
+          <ul class="status-list">
+            <li><strong>Database</strong><span id="status-database">online</span></li>
+            <li><strong>Voice STT</strong><span id="status-stt">ready</span></li>
+            <li><strong>Voice TTS</strong><span id="status-tts">ready</span></li>
+            <li><strong>Memory Cache</strong><span id="status-memory">ready</span></li>
+            <li><strong>WebSocket</strong><span id="status-ws">connected</span></li>
+          </ul>
+        </div>
+
+        <div class="system-log">
+          <div class="panel-subtitle">Live Log</div>
+          <div id="log-stream" class="log-stream">
+            <div class="log-item">Initializing core systems...</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel panel-center">
+        <div class="orb-shell">
+          <div class="orb-glow"></div>
+          <div class="orb-core">
+            <div class="orb-ring ring-one"></div>
+            <div class="orb-ring ring-two"></div>
+            <div class="orb-ring ring-three"></div>
+            <div class="orb-label">JARVIS</div>
+          </div>
+          <div class="orb-status">
+            <span>Reactive Core</span>
+            <span id="orb-state">Awaiting input...</span>
+          </div>
+        </div>
+
+        <div class="panel-notes">
+          <div class="panel-subtitle">Neural Diagnostics</div>
+          <div class="notes-grid">
+            <div><strong>Target</strong><span>System Integrity</span></div>
+            <div><strong>Mode</strong><span>HUD Interface</span></div>
+            <div><strong>Frame</strong><span id="metric-fps">60fps</span></div>
+            <div><strong>Scanline</strong><span>active</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel panel-right">
+        <div class="panel-header">
+          <span>Command Console</span>
+          <button id="btn-connect" class="btn btn-neon">CONNECT</button>
+        </div>
+
+        <div class="chat-box" id="chat-box">
+          <div class="chat-message incoming">
+            <span class="chat-author">JARVIS</span>
+            <p>Systems nominal. Awaiting instruction.</p>
+          </div>
+        </div>
+
+        <div class="chat-controls">
+          <input id="chat-input" type="text" placeholder="Type your command..." autocomplete="off" />
+          <button id="btn-send" class="btn btn-cyan">SEND</button>
+        </div>
+
+        <div class="voice-panel">
+          <div class="panel-subtitle">Voice Interface</div>
+          <div class="voice-grid">
+            <button id="btn-record" class="btn btn-pink">START RECORDING</button>
+            <button id="btn-stop" class="btn btn-outline">STOP</button>
+          </div>
+          <div class="voice-status">Microphone: <span id="voice-state">idle</span></div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="hud-footer">
+      <div>© Stark Industries</div>
+      <div id="footer-status">JARVIS HUD active</div>
+    </footer>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+@keyframes spinForward {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes spinReverse {
+  0% { transform: rotate(360deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { transform: scale(0.96); opacity: 0.7; }
+  50% { transform: scale(1.04); opacity: 1; }
+}
+
+@keyframes backgroundScan {
+  0% { background-position: 0 0; }
+  100% { background-position: 24px 24px; }
+}
+
+body {
+  animation: backgroundScan 30s linear infinite;
+}
+
+@keyframes flashText {
+  0%, 100% { opacity: 0.8; }
+  50% { opacity: 1; }
+}
+
+.hud-brand,
+.orb-label {
+  animation: flashText 4s ease-in-out infinite;
+}

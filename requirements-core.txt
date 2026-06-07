@@ -1,0 +1,28 @@
+# ============================================================
+# JARVIS — Core Requirements (Milestone 1 only)
+# Install this first to test the server quickly.
+# Then install the full requirements.txt for all features.
+# ============================================================
+
+# Web Framework
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+
+# Config & Validation
+pydantic==2.7.4
+pydantic-settings==2.3.3
+python-dotenv==1.0.1
+
+# Database
+sqlalchemy==2.0.31
+aiosqlite==0.20.0
+
+# Auth (needed for models.py imports)
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Utilities
+aiofiles==23.2.1
+rich==13.7.1
+httpx==0.27.0

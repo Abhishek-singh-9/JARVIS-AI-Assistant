@@ -1,0 +1,60 @@
+# ============================================================
+# JARVIS AI Voice Assistant — Python Dependencies
+# ============================================================
+# Install: pip install -r requirements.txt
+# Python version required: 3.10+
+# ============================================================
+
+# --- Web Framework ---
+fastapi==0.111.0
+uvicorn[standard]==0.30.1       # ASGI server with WebSocket support
+websockets==12.0                # WebSocket protocol
+python-multipart==0.0.9        # File upload support
+
+# --- Configuration & Validation ---
+pydantic==2.7.4                 # Data validation (built into FastAPI)
+pydantic-settings==2.3.3        # Settings management from .env
+python-dotenv==1.0.1            # Load .env file
+
+# --- Database ---
+sqlalchemy==2.0.31              # ORM — works with SQLite & PostgreSQL
+alembic==1.13.2                 # Database migrations
+aiosqlite==0.20.0               # Async SQLite driver
+
+# --- Authentication ---
+python-jose[cryptography]==3.3.0  # JWT token creation & validation
+passlib[bcrypt]==1.7.4           # Password hashing with bcrypt
+bcrypt==4.1.3                   # bcrypt hashing backend
+
+# --- Google Gemini AI ---
+google-generativeai==0.7.2      # Official Gemini Python SDK
+
+# --- Vector Database (Long-term Memory) ---
+chromadb==0.5.3                 # ChromaDB vector database
+
+# --- Voice: Speech to Text ---
+faster-whisper==1.0.3           # Fast local Whisper STT
+ctranslate2==4.4.0              # Backend for faster-whisper
+
+# --- Voice: Text to Speech ---
+edge-tts==6.1.12                # Free Microsoft neural TTS
+
+# --- Audio Processing ---
+soundfile==0.12.1               # Read/write audio files
+numpy==1.26.4                   # Numerical operations for audio
+
+# --- System Monitoring ---
+psutil==6.0.0                   # CPU, RAM, Disk, Network, Battery
+
+# --- HTTP Client (for external APIs) ---
+httpx==0.27.0                   # Async HTTP client
+
+# --- Utilities ---
+aiofiles==23.2.1                # Async file I/O
+python-slugify==8.0.4           # URL-safe string generation
+rich==13.7.1                    # Beautiful terminal logging
+
+# --- Testing ---
+pytest==8.2.2                   # Testing framework
+pytest-asyncio==0.23.7          # Async test support
+httpx==0.27.0                   # Test client for FastAPI

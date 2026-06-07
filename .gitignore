@@ -1,0 +1,86 @@
+# ============================================================
+# JARVIS .gitignore
+# ============================================================
+
+# --- Secrets (NEVER commit these) ---
+.env
+*.env
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+MANIFEST
+
+# --- Virtual Environments ---
+venv/
+env/
+ENV/
+.venv/
+.env/
+jarvis_env/
+
+# --- Database files ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- ChromaDB (vector DB storage) ---
+memory/chromadb/
+
+# --- Audio cache (generated TTS files) ---
+audio_cache/
+*.mp3
+*.wav
+*.ogg
+*.webm
+
+# --- Logs ---
+logs/
+*.log
+
+# --- IDE & OS ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Testing ---
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# --- Docker ---
+.dockerignore
+
+# --- Jupyter (if used for experiments) ---
+.ipynb_checkpoints/
+
+# --- Faster-Whisper model cache ---
+models/
+*.bin
+*.pt
+
+# --- Node (if frontend tooling is added later) ---
+node_modules/
